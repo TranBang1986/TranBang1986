@@ -30,8 +30,10 @@ Draw the wind. Land the seeds. 2400 garden puzzles from Easy to Hard.
 
 Place towers on a grid. Hold the route through endless waves.
 
-[Google Play](https://play.google.com/store/apps/details?id=com.tranbang.gridbound_defense) · App Store — coming soon
+[App Store](https://apps.apple.com/us/app/gridbound-defense/id6827410770) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.gridbound_defense)
 
+<img src="qr/gridbound-defense-ios.png" width="120" height="120" alt="QR code for Gridbound Defense on the App Store">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="qr/gridbound-defense-android.png" width="120" height="120" alt="QR code for Gridbound Defense on Google Play">
 
 ---
@@ -119,7 +121,7 @@ Game giải đố chơi được offline. Tiến trình lưu trên máy. Quảng
 | | Game | Cửa hàng |
 | --- | --- | --- |
 | <img src="icons/drift.png" width="36" height="36" alt=""> | **Drift - Wind Seeds** — vẽ gió, đưa hạt bồ công anh vào vườn | [App Store](https://apps.apple.com/us/app/drift-wind-seeds/id6825254505) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.drift) |
-| <img src="icons/gridbound-defense.png" width="36" height="36" alt=""> | **Gridbound Defense** — đặt tháp trên lưới, giữ đường địch qua các wave | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.gridbound_defense) |
+| <img src="icons/gridbound-defense.png" width="36" height="36" alt=""> | **Gridbound Defense** — đặt tháp trên lưới, giữ đường địch qua các wave | [App Store](https://apps.apple.com/us/app/gridbound-defense/id6827410770) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.gridbound_defense) |
 | <img src="icons/chop-chop-quiz.png" width="36" height="36" alt=""> | **Chớp Chớp Quiz** — đố vui 120 giây, đúng +1 sao, sai về 0 | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.chop_chop_quiz) |
 | <img src="icons/block-stack.png" width="36" height="36" alt=""> | **Block Stack** — Marathon, Block Blast kéo thả, Gạch ăn màu | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.block_stack) |
 | <img src="icons/number-weave.png" width="36" height="36" alt=""> | **Number Weave** — kéo một đường qua lưới số cho đúng TARGET | [App Store](https://apps.apple.com/us/app/number-weave/id6819508757) · [Google Play](https://play.google.com/store/apps/details?id=com.numberweave.number_weave) |
