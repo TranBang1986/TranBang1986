@@ -1,10 +1,12 @@
-# Puzzle games
+# Games & apps
 
-Independent casual puzzles · No account required
+Independent casual puzzles and a personal work-time tool · No account required
 
 Small puzzle games you can play offline. Progress stays on your device. Ads, if shown, come from Google AdMob.
 
 **Support:** [tranbang13@gmail.com](mailto:tranbang13@gmail.com) · **Privacy:** [privacy-policy.html](privacy-policy.html)
+
+## Games
 
 Tap a store link, or scan **one QR at a time**.
 
@@ -116,6 +118,22 @@ Rotate mirrors. Split the beam. 680 optics puzzles from Easy to Hard.
 
 ---
 
+## Apps
+
+Utility apps, separate from the games above.
+
+### Leave & OT Tracker (Nghỉ Phép & OT)
+
+<img src="icons/leave-ot.png" width="64" height="64" alt="Leave & OT Tracker icon">
+
+Personal app to track annual leave left and estimate overtime (OT) pay. Works offline, no account.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.tranbang.leaveot) · App Store — coming soon · [Privacy policy](https://sites.google.com/view/chinhsachbaomatnghiphep) · [Terms](https://sites.google.com/view/dieukhoansudungnghiphep)
+
+<img src="qr/leave-ot-android.png" width="120" height="120" alt="QR code for Leave & OT Tracker on Google Play">
+
+---
+
 ## Trò chơi giải đố
 
 Game giải đố chơi được offline. Tiến trình lưu trên máy. Quảng cáo (nếu có) từ Google AdMob. Liên hệ: [tranbang13@gmail.com](mailto:tranbang13@gmail.com).
@@ -130,3 +148,11 @@ Game giải đố chơi được offline. Tiến trình lưu trên máy. Quảng
 | <img src="icons/one-line-maze.png" width="36" height="36" alt=""> | **One Line Maze** — vẽ một đường, dẫn bóng, tránh chướng ngại | [App Store](https://apps.apple.com/us/app/one-line-maze-puzzle/id6819576035) · [Google Play](https://play.google.com/store/apps/details?id=com.onelinemaze.one_line_maze) |
 | <img src="icons/weight-balance.png" width="36" height="36" alt=""> | **Weight Balance** — puzzle thăng bằng | [Google Play](https://play.google.com/store/apps/details?id=com.weightbalance.weight_balance) |
 | <img src="icons/light-split.png" width="36" height="36" alt=""> | **Light Split** — xoay gương, tách ánh sáng, đưa màu về đích | [Google Play](https://play.google.com/store/apps/details?id=com.lightsplit.light_split) |
+
+## Ứng dụng
+
+Ứng dụng tiện ích, tách riêng với các game ở trên.
+
+| | Ứng dụng | Cửa hàng |
+| --- | --- | --- |
+| <img src="icons/leave-ot.png" width="36" height="36" alt=""> | **Nghỉ Phép & OT** — theo dõi ngày phép còn lại và ước tính tiền tăng ca (OT), chạy offline, không cần tài khoản | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.leaveot) · [Chính sách bảo mật](https://sites.google.com/view/chinhsachbaomatnghiphep) · [Điều khoản](https://sites.google.com/view/dieukhoansudungnghiphep) |
