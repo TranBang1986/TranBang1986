@@ -46,8 +46,10 @@ Place towers on a grid. Hold the route through endless waves.
 
 Đố vui 120 giây: đúng +1 sao, sai về 0. Càng cao càng khó!
 
-[Google Play](https://play.google.com/store/apps/details?id=com.tranbang.chop_chop_quiz) · App Store — coming soon
+[App Store](https://apps.apple.com/us/app/ch%E1%BB%9Bp-ch%E1%BB%9Bp-quiz-nh%C6%B0-ch%E1%BB%9Bp/id6828673957) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.chop_chop_quiz)
 
+<img src="qr/chop-chop-quiz-ios.png" width="120" height="120" alt="QR code for Chớp Chớp Quiz on the App Store">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="qr/chop-chop-quiz-android.png" width="120" height="120" alt="QR code for Chớp Chớp Quiz on Google Play">
 
 ---
@@ -134,6 +136,18 @@ Personal app to track annual leave left and estimate overtime (OT) pay. Works of
 
 ---
 
+### PDF Shelf - All In One
+
+<img src="icons/pdf-shelf.png" width="64" height="64" alt="PDF Shelf icon">
+
+All-in-one PDF tools: view, edit, scan, merge, convert, lock & print.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.tranbang.pdf_shelf) · App Store — coming soon · [Privacy policy](pdf-shelf-privacy.html)
+
+<img src="qr/pdf-shelf-android.png" width="120" height="120" alt="QR code for PDF Shelf on Google Play">
+
+---
+
 ## Trò chơi giải đố
 
 Game giải đố chơi được offline. Tiến trình lưu trên máy. Quảng cáo (nếu có) từ Google AdMob. Liên hệ: [tranbang13@gmail.com](mailto:tranbang13@gmail.com).
@@ -142,7 +156,7 @@ Game giải đố chơi được offline. Tiến trình lưu trên máy. Quảng
 | --- | --- | --- |
 | <img src="icons/drift.png" width="36" height="36" alt=""> | **Drift - Wind Seeds** — vẽ gió, đưa hạt bồ công anh vào vườn | [App Store](https://apps.apple.com/us/app/drift-wind-seeds/id6825254505) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.drift) |
 | <img src="icons/gridbound-defense.png" width="36" height="36" alt=""> | **Gridbound Defense** — đặt tháp trên lưới, giữ đường địch qua các wave | [App Store](https://apps.apple.com/us/app/gridbound-defense/id6827410770) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.gridbound_defense) |
-| <img src="icons/chop-chop-quiz.png" width="36" height="36" alt=""> | **Chớp Chớp Quiz** — đố vui 120 giây, đúng +1 sao, sai về 0 | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.chop_chop_quiz) |
+| <img src="icons/chop-chop-quiz.png" width="36" height="36" alt=""> | **Chớp Chớp Quiz** — đố vui 120 giây, đúng +1 sao, sai về 0 | [App Store](https://apps.apple.com/us/app/ch%E1%BB%9Bp-ch%E1%BB%9Bp-quiz-nh%C6%B0-ch%E1%BB%9Bp/id6828673957) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.chop_chop_quiz) |
 | <img src="icons/block-stack.png" width="36" height="36" alt=""> | **Block Stack** — Marathon, Block Blast kéo thả, Gạch ăn màu | [App Store](https://apps.apple.com/us/app/block-stack-marathon/id6835803743) · [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.block_stack) |
 | <img src="icons/number-weave.png" width="36" height="36" alt=""> | **Number Weave** — kéo một đường qua lưới số cho đúng TARGET | [App Store](https://apps.apple.com/us/app/number-weave/id6819508757) · [Google Play](https://play.google.com/store/apps/details?id=com.numberweave.number_weave) |
 | <img src="icons/one-line-maze.png" width="36" height="36" alt=""> | **One Line Maze** — vẽ một đường, dẫn bóng, tránh chướng ngại | [App Store](https://apps.apple.com/us/app/one-line-maze-puzzle/id6819576035) · [Google Play](https://play.google.com/store/apps/details?id=com.onelinemaze.one_line_maze) |
@@ -156,3 +170,4 @@ Game giải đố chơi được offline. Tiến trình lưu trên máy. Quảng
 | | Ứng dụng | Cửa hàng |
 | --- | --- | --- |
 | <img src="icons/leave-ot.png" width="36" height="36" alt=""> | **Nghỉ Phép & OT** — theo dõi ngày phép còn lại và ước tính tiền tăng ca (OT), chạy offline, không cần tài khoản | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.leaveot) · [Chính sách bảo mật](https://sites.google.com/view/chinhsachbaomatnghiphep) · [Điều khoản](https://sites.google.com/view/dieukhoansudungnghiphep) |
+| <img src="icons/pdf-shelf.png" width="36" height="36" alt=""> | **PDF Shelf - All In One** — bộ công cụ PDF: xem, sửa, quét, gộp, chuyển đổi, khóa & in | [Google Play](https://play.google.com/store/apps/details?id=com.tranbang.pdf_shelf) · [Chính sách bảo mật](pdf-shelf-privacy-vi.html) |
